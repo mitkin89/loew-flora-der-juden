@@ -6,6 +6,8 @@
   <sub>Immanuel Löw</sub>
 </p>
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24701838.svg)](https://doi.org/10.5281/zenodo.24701838)
+
 [English](README.md) · **Deutsch**
 
 Immanuel Löw (1854–1944), *Die Flora der Juden*, das Standardwerk über die Pflanzen in Bibel, Mischna, Talmud und Midrasch und ihre Namen im Hebräischen, Aramäischen, Syrischen, Arabischen, Griechischen und Lateinischen, nach den gedruckten Bänden transkribiert:
@@ -38,6 +40,6 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 
 ## Zitieren
 
-Itkin, Igor Mendel (Hg.): *Immanuel Löw, Die Flora der Juden – digital edition*, Version 1.0.0, 2026.
+Itkin, Igor Mendel (Hg.): *Immanuel Löw, Die Flora der Juden – digital edition*, Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24701838
 
-Siehe [CITATION.cff](CITATION.cff).
+Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.

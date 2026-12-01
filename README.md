@@ -6,6 +6,8 @@
   <sub>Immanuel Löw</sub>
 </p>
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24701838.svg)](https://doi.org/10.5281/zenodo.24701838)
+
 **English** · [Deutsch](README.de.md)
 
 Immanuel Löw (1854–1944), *Die Flora der Juden*, the standard work on the plants of the Bible, Mishnah, Talmud and Midrash and their names in Hebrew, Aramaic, Syriac, Arabic, Greek and Latin, transcribed from the printed volumes:
@@ -51,6 +53,6 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 ## Citation
 
-Itkin, Igor Mendel (ed.): *Immanuel Löw, Die Flora der Juden – digital edition*, version 1.0.0, 2026.
+Itkin, Igor Mendel (ed.): *Immanuel Löw, Die Flora der Juden – digital edition*, version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24701838
 
-See [CITATION.cff](CITATION.cff).
+See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.

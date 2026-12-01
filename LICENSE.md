@@ -6,4 +6,4 @@ The transcription, structured data, DSL dictionaries, figures as extracted, plan
 under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**:
 https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode).
 
-Attribution: Igor Mendel Itkin (ed.), Immanuel Löw, Die Flora der Juden – digital edition, with the version (and DOI, once archived) of the release you use.
+Attribution: Igor Mendel Itkin (ed.), Immanuel Löw, Die Flora der Juden – digital edition, with the version and DOI of the release you use.
