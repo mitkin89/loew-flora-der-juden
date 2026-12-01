@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Immanuel Löw, Die Flora der Juden – digital edition (vols. I–IV)"
+authors:
+  - family-names: Itkin
+    given-names: Igor Mendel
+version: "1.0.0"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/mitkin89/loew-flora-der-juden"
+keywords: [Löw, Flora der Juden, botany, plant names, Talmud, Mishnah, Bible, Jewish studies, DSL]
+references:
+  - type: book
+    title: "Die Flora der Juden"
+    authors:
+      - family-names: Löw
+        given-names: Immanuel
+    year: 1924
+    notes: "4 vols., Vienna and Leipzig 1924–1934 (Veröffentlichungen der Alexander Kohut Memorial Foundation)"
